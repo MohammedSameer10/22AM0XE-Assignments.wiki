@@ -10,7 +10,9 @@ Day 1: Introduction to Docker, Kubernetes, and GitHub
 6. Namespace Assignment: Deployed the pod into a namespace identified by my registration number.
 7. Created a Kubernetes Deployment: Managed the application lifecycle by successfully setting up a deployment.
 8. Exposed the Deployment via Service: Made the pod accessible by exposing the deployment using a Kubernetes Service.
-Day 2: Machine Learning Deployment and Cloud Platforms
+
+
+Day 2: Machine Learning Deployment and Cloud Platforms: 
 
 1. Deployed a Chatbot Model: Deployed a basic chatbot model and exposed it as a service within Kubernetes.
 ![image](https://github.com/user-attachments/assets/d8081434-c6e4-4327-b36f-d15793823879)
